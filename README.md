@@ -2,9 +2,7 @@
 
 A Claude Code mod: a small black-and-white tuxedo cat that sits on one row above your prompt.
 
-```
-= o w o = ~  Domino is watching you type   [ Pet ] [ Treat ] [ Hide ]
-```
+![Domino idle, watching a tool, napping, purring and eating](assets/preview.svg)
 
 - Blinks and swishes its tail while idle
 - Watches tools run, eyes darting (`< w <` / `> w >`)
