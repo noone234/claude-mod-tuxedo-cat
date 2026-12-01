@@ -1,0 +1,13 @@
+{
+  "name": "claude-mod-tuxedo-cat",
+  "description": "A tuxedo cat companion mod for Claude Code",
+  "owner": {
+    "name": "Christopher Wolfe"
+  },
+  "plugins": [
+    {
+      "name": "tuxedo-cat",
+      "source": "./"
+    }
+  ]
+}

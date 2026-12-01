@@ -1,0 +1,8 @@
+{
+  "name": "tuxedo-cat",
+  "version": "0.1.0",
+  "description": "A black-and-white tuxedo cat that lives above your prompt, naps, watches your tools run, and likes being petted.",
+  "author": { "name": "Christopher Wolfe" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
